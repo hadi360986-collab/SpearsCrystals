@@ -1,0 +1,16 @@
+# Set mode to TEST on the test server and MAIN on the main SMP.
+mode: TEST
+# TEST = 30 seconds; MAIN = 600 seconds (10 minutes).
+warden:
+  test-seconds: 30
+  main-seconds: 600
+  max-events-per-server: 1
+  announce-interval-seconds: 30
+crystals:
+  # Weighted random selection. WARDEN_CRYSTAL is intentionally not in this list.
+  spin-pool:
+    - FIRE_CRYSTAL
+    - ICE_CRYSTAL
+    - SHADOW_CRYSTAL
+    - LIGHTNING_CRYSTAL
+    - WIND_CRYSTAL

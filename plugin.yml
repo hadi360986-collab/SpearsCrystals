@@ -1,0 +1,20 @@
+name: SpearsCrystals
+version: 1.0.0
+main: com.spears.crystals.SpearsCrystals
+api-version: '1.21'
+author: SPEARS SMP
+commands:
+  crystals:
+    description: Give every online player one random crystal spin
+    usage: /crystals spin
+    permission: spearscrystals.admin
+  create:
+    description: Start the Warden Crystal event at your location
+    usage: /create WARDEN_CRYSTAL
+    permission: spearscrystals.admin
+  warden:
+    description: Warden event status or cancel
+    usage: /warden <status|cancel>
+permissions:
+  spearscrystals.admin:
+    default: op
